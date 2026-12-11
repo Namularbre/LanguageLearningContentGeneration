@@ -25,6 +25,11 @@ class PacksTest(unittest.TestCase):
         pack["texts"][0]["title"] = "Şcoala"
         self.assertTrue(any("cedilla" in problem for problem in packs.check(pack)))
 
+    def test_a_cover_that_is_not_https_is_reported(self):
+        pack = copy.deepcopy(packs.load(PACKS[0]))
+        pack["texts"][0]["coverUrl"] = "http://example.com/cover.png"
+        self.assertTrue(any("coverUrl" in problem for problem in packs.check(pack)))
+
     def test_a_word_without_lemma_entry_is_reported(self):
         pack = copy.deepcopy(packs.load(PACKS[0]))
         pack["lemmas"].pop(0)

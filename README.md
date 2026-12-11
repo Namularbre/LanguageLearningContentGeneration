@@ -277,6 +277,8 @@ The language code in the URL is only matched against the existing file names, so
 
 Format version **1**, read by the app's `ContentPackParser`. The full explanation is in the app's [`docs/understanding/content-packs.md`](https://github.com/Namularbre/LanguageLearning/blob/m1-prototype/docs/understanding/content-packs.md).
 
+A text may have a `coverUrl`: an image shown in the app's Library (loaded with Coil). The covers are the PNG files of [`covers/`](covers/), served by raw.githubusercontent.com like the packs.
+
 ```mermaid
 classDiagram
     direction LR
@@ -308,6 +310,7 @@ classDiagram
         kind: STORY / DIALOGUE / NEWS
         title
         minutes
+        coverUrl?: https image, see covers/
         review: ai / human
     }
     class Sentence {
