@@ -792,7 +792,7 @@
       "kind": "STORY",
       "title": "Le marché du samedi",
       "minutes": 2,
-      "coverUrl": "https://raw.githubusercontent.com/Namularbre/languagelearningcontentgeneration/master/covers/market.png",
+      "coverUrl": "https://raw.githubusercontent.com/Namularbre/languagelearningcontentgeneration/main/covers/market.png",
       "sentences": [
         {
           "tokens": [
@@ -926,7 +926,7 @@
       "kind": "DIALOGUE",
       "title": "À la gare",
       "minutes": 2,
-      "coverUrl": "https://raw.githubusercontent.com/Namularbre/languagelearningcontentgeneration/master/covers/station.png",
+      "coverUrl": "https://raw.githubusercontent.com/Namularbre/languagelearningcontentgeneration/main/covers/station.png",
       "sentences": [
         {
           "tokens": [
@@ -1048,7 +1048,7 @@
       "kind": "DIALOGUE",
       "title": "Au café",
       "minutes": 2,
-      "coverUrl": "https://raw.githubusercontent.com/Namularbre/languagelearningcontentgeneration/master/covers/cafe.png",
+      "coverUrl": "https://raw.githubusercontent.com/Namularbre/languagelearningcontentgeneration/main/covers/cafe.png",
       "sentences": [
         {
           "tokens": [
@@ -1168,7 +1168,7 @@
       "kind": "STORY",
       "title": "Une promenade au parc",
       "minutes": 2,
-      "coverUrl": "https://raw.githubusercontent.com/Namularbre/languagelearningcontentgeneration/master/covers/park.png",
+      "coverUrl": "https://raw.githubusercontent.com/Namularbre/languagelearningcontentgeneration/main/covers/park.png",
       "sentences": [
         {
           "tokens": [
@@ -1283,7 +1283,7 @@
       "kind": "STORY",
       "title": "Le week-end dernier",
       "minutes": 2,
-      "coverUrl": "https://raw.githubusercontent.com/Namularbre/languagelearningcontentgeneration/master/covers/weekend.png",
+      "coverUrl": "https://raw.githubusercontent.com/Namularbre/languagelearningcontentgeneration/main/covers/weekend.png",
       "sentences": [
         {
           "tokens": [

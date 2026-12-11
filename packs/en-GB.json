@@ -702,7 +702,7 @@
       "kind": "STORY",
       "title": "A rainy morning",
       "minutes": 2,
-      "coverUrl": "https://raw.githubusercontent.com/Namularbre/languagelearningcontentgeneration/master/covers/rain.png",
+      "coverUrl": "https://raw.githubusercontent.com/Namularbre/languagelearningcontentgeneration/main/covers/rain.png",
       "sentences": [
         {
           "tokens": [
@@ -828,7 +828,7 @@
       "kind": "DIALOGUE",
       "title": "At the bakery",
       "minutes": 2,
-      "coverUrl": "https://raw.githubusercontent.com/Namularbre/languagelearningcontentgeneration/master/covers/bakery.png",
+      "coverUrl": "https://raw.githubusercontent.com/Namularbre/languagelearningcontentgeneration/main/covers/bakery.png",
       "sentences": [
         {
           "tokens": [
@@ -942,7 +942,7 @@
       "kind": "STORY",
       "title": "A walk in the park",
       "minutes": 2,
-      "coverUrl": "https://raw.githubusercontent.com/Namularbre/languagelearningcontentgeneration/master/covers/park.png",
+      "coverUrl": "https://raw.githubusercontent.com/Namularbre/languagelearningcontentgeneration/main/covers/park.png",
       "sentences": [
         {
           "tokens": [
@@ -1053,7 +1053,7 @@
       "kind": "DIALOGUE",
       "title": "At the café",
       "minutes": 2,
-      "coverUrl": "https://raw.githubusercontent.com/Namularbre/languagelearningcontentgeneration/master/covers/cafe.png",
+      "coverUrl": "https://raw.githubusercontent.com/Namularbre/languagelearningcontentgeneration/main/covers/cafe.png",
       "sentences": [
         {
           "tokens": [
@@ -1170,7 +1170,7 @@
       "kind": "STORY",
       "title": "Last weekend",
       "minutes": 2,
-      "coverUrl": "https://raw.githubusercontent.com/Namularbre/languagelearningcontentgeneration/master/covers/weekend.png",
+      "coverUrl": "https://raw.githubusercontent.com/Namularbre/languagelearningcontentgeneration/main/covers/weekend.png",
       "sentences": [
         {
           "tokens": [
