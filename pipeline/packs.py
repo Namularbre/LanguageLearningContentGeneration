@@ -80,6 +80,8 @@ def check(pack: dict) -> list[str]:
                     problems.append(f"{where}: note of '{token['text']}' is not in every UI language")
         if words == 0:
             problems.append(f"{text['id']} has no word")
+        if "coverUrl" in text and not text["coverUrl"].startswith("https://"):
+            problems.append(f"{text['id']}: coverUrl must be an https address")
 
     for lemma in pack.get("lemmas", []):
         for example in lemma.get("examples", []):

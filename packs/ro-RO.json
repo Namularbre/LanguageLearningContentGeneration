@@ -1,7 +1,7 @@
 {
   "format": 1,
   "languageCode": "ro-RO",
-  "version": 1,
+  "version": 2,
   "lemmas": [
     {
       "id": "ro:și",
@@ -1011,6 +1011,7 @@
       "kind": "STORY",
       "title": "Sâmbăta la piață",
       "minutes": 3,
+      "coverUrl": "https://raw.githubusercontent.com/Namularbre/languagelearningcontentgeneration/main/covers/market.png",
       "sentences": [
         {
           "tokens": [
@@ -1215,6 +1216,7 @@
       "kind": "DIALOGUE",
       "title": "La gară",
       "minutes": 2,
+      "coverUrl": "https://raw.githubusercontent.com/Namularbre/languagelearningcontentgeneration/main/covers/station.png",
       "sentences": [
         {
           "tokens": [
@@ -1375,6 +1377,7 @@
       "kind": "STORY",
       "title": "Cafeaua de dimineață",
       "minutes": 2,
+      "coverUrl": "https://raw.githubusercontent.com/Namularbre/languagelearningcontentgeneration/main/covers/coffee.png",
       "sentences": [
         {
           "tokens": [
@@ -1500,6 +1503,7 @@
       "kind": "NEWS",
       "title": "Vremea în weekend",
       "minutes": 2,
+      "coverUrl": "https://raw.githubusercontent.com/Namularbre/languagelearningcontentgeneration/main/covers/weather.png",
       "sentences": [
         {
           "tokens": [
@@ -1630,6 +1634,7 @@
       "kind": "STORY",
       "title": "În parc",
       "minutes": 2,
+      "coverUrl": "https://raw.githubusercontent.com/Namularbre/languagelearningcontentgeneration/main/covers/park.png",
       "sentences": [
         {
           "tokens": [
@@ -1733,6 +1738,7 @@
       "kind": "DIALOGUE",
       "title": "La cafenea",
       "minutes": 2,
+      "coverUrl": "https://raw.githubusercontent.com/Namularbre/languagelearningcontentgeneration/main/covers/cafe.png",
       "sentences": [
         {
           "tokens": [
@@ -1858,6 +1864,7 @@
       "kind": "STORY",
       "title": "Weekendul trecut",
       "minutes": 2,
+      "coverUrl": "https://raw.githubusercontent.com/Namularbre/languagelearningcontentgeneration/main/covers/weekend.png",
       "sentences": [
         {
           "tokens": [
